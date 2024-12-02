@@ -24,5 +24,6 @@ Snippets of our test suite status:
 
 ![image](https://github.com/user-attachments/assets/8b44af86-68dd-434a-bc86-0b520ded5fe6)
 
-## help&support test cases
-![image](https://github.com/user-attachments/assets/3ebd8ddb-fc01-4127-aaca-670de1a3ac20)
+## movieListing test cases
+![image](https://github.com/user-attachments/assets/d089317d-5e09-41a3-88ec-6df8819ec8e2)
+
